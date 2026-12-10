@@ -16,7 +16,7 @@ export function Cabecera() {
 // 🪜 PieDePagina: un <footer className="pie"> con el texto  «© 2026/27 · 6 libros»
 //    (el curso, de CURSO; el número, LIBROS.length: nada escrito a mano).
 export function PieDePagina() {
-  throw new Error("Sin hacer");
+  return <footer className="pie">{LIBROS.length} titulos en {CURSO}</footer>
 }
 
 // ✍️ LibroDestacado: el PRIMER libro de LIBROS, así:
