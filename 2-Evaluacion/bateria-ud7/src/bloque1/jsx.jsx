@@ -30,10 +30,10 @@ export function LibroDestacado() {
 
   return ( 
   <article className="destacado">
-    <h2>{libro.titulo}</h2> // titulo de ese libro
-    <p>{libro.autor} · {libro.anio}</p> // autor del libro y el año
+    <h2>{libro.titulo}</h2> {/* titulo de ese libro */}
+    <p>{libro.autor} · {libro.anio}</p> {/*autor del libro y el año*/}
     <img src={`/portadas/${libro.isbn}.jpg`} alt={`Portada de ${libro.titulo}`} />
-    // portada y el numero de serie 
+    {/*portada y el numero de serie */}
   </article>
   );
 }
@@ -47,10 +47,10 @@ export function LibroDestacado() {
 export function Buscador() {
 
   return(
-  <form role="search" className="buscador"> //className palabra reservada
+  <form role="search" className="buscador"> {/*className palabra reservada*/}
     <label htmlFor="q">Buscar</label>
     <input type="search" id="q" placeholder="Título o autor"/>
-    // con un style de fondo rojo y letra blanca
+    {/*con un style de fondo rojo y letra blanca*/}
     <button type="submit" style={{backgroundColor:"#ea4335", color:"white"}}>🔍</button>
   </form>
   );
